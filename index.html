@@ -397,6 +397,77 @@
   .card.classroom{--accent:var(--plum);}
   .card.talks{--accent:var(--rose);}
 
+  /* ---------- REKHI CENTERS PORTAL BANNER ---------- */
+  .portal-link{
+    max-width:1180px;
+    margin:28px auto 0;
+    display:flex;
+    align-items:center;
+    gap:24px;
+    padding:24px 28px;
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-left:5px solid var(--teal);
+    border-radius:18px;
+    box-shadow:var(--shadow);
+    text-decoration:none;
+    color:inherit;
+    transition:transform .35s cubic-bezier(.2,.7,.3,1), box-shadow .35s;
+  }
+  .portal-link:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 10px rgba(18,40,33,0.05), 0 22px 40px -18px rgba(18,40,33,0.28);
+  }
+  .portal-link:hover .portal-go{transform:translate(3px,-3px);opacity:1;}
+  .portal-link:focus-visible{outline:2px solid var(--teal);outline-offset:3px;}
+  .portal-icon{
+    flex-shrink:0;
+    width:72px;height:72px;
+    border-radius:16px;
+    background:color-mix(in srgb, var(--teal) 12%, white);
+    color:var(--teal);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .portal-icon svg{width:44px;height:44px;}
+  .portal-icon .hub-dot{animation:dot-pulse 2.4s ease-in-out infinite;}
+  .portal-icon .hub-dot.h2{animation-delay:.4s;}
+  .portal-icon .hub-dot.h3{animation-delay:.8s;}
+  .portal-text{flex:1;min-width:0;}
+  .portal-text .tag{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:6px;
+  }
+  .portal-text h3{
+    font-family:'DM Serif Display',serif;
+    font-weight:400;
+    font-size:24px;
+    margin:0 0 8px;
+  }
+  .portal-text p{
+    color:var(--ink-soft);
+    font-size:14.5px;
+    line-height:1.6;
+    margin:0;
+  }
+  .portal-go{
+    flex-shrink:0;
+    width:38px;height:38px;
+    border-radius:50%;
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0.75;
+    transition:transform .3s ease, opacity .3s ease;
+  }
+  .portal-go svg{width:16px;height:16px;stroke:var(--ink);}
+  @media (max-width:640px){
+    .portal-link{flex-direction:column;align-items:flex-start;gap:16px;padding:22px 20px;}
+    .portal-go{align-self:flex-end;}
+  }
+
   /* ---------- FOOTER ---------- */
   footer{
     background:var(--teal-deep);
@@ -642,6 +713,23 @@
     </a>
 
   </div>
+
+  <a class="portal-link" href="https://rekhi-centers.onrender.com/" target="_blank" rel="noopener noreferrer">
+    <div class="portal-icon">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 14v10M24 24 12 34M24 24l12 10" opacity="0.5"/>
+        <circle class="hub-dot" cx="24" cy="11" r="5" fill="currentColor"/>
+        <circle class="hub-dot h2" cx="11" cy="36" r="5" fill="currentColor"/>
+        <circle class="hub-dot h3" cx="37" cy="36" r="5" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="portal-text">
+      <div class="tag">Rekhi Centers</div>
+      <h3>Rekhi Centers Portal</h3>
+      <p>One place for center profiling, activities recording, and viewing the activities of the different Rekhi Centers.</p>
+    </div>
+    <div class="portal-go"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></div>
+  </a>
 </section>
 
 <footer>
